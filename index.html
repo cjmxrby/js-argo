@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>绿色生活笔记 · 可持续发展博客</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="分享可持续发展的理念与实践：节能减排、低碳生活、绿色消费等。">
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft Yahei",sans-serif;
+      line-height: 1.6;
+      color: #1f2933;
+      background: #f5f7fa;
+    }
+
+    header {
+      background: linear-gradient(135deg,#166534,#4ade80);
+      color: #ecfdf5;
+      padding: 32px 16px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      letter-spacing: 0.08em;
+    }
+
+    header p {
+      margin: 0;
+      font-size: 0.95rem;
+      opacity: 0.9;
+    }
+
+    nav {
+      background: #0f172a;
+      color: #e5e7eb;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      padding: 10px 16px;
+      font-size: 0.9rem;
+    }
+
+    nav a {
+      color: #e5e7eb;
+      text-decoration: none;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+    }
+
+    nav a:hover {
+      border-color: #4ade80;
+      background: rgba(74,222,128,0.1);
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 16px;
+      display: grid;
+      grid-template-columns: 2.3fr 1fr;
+      gap: 16px;
+    }
+
+    main {
+      min-width: 0;
+    }
+
+    article {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 18px 20px 20px;
+      margin-bottom: 14px;
+      box-shadow: 0 8px 20px rgba(15,23,42,0.06);
+    }
+
+    article h2 {
+      margin-top: 0;
+      margin-bottom: 6px;
+      font-size: 1.25rem;
+      color: #14532d;
+    }
+
+    .post-meta {
+      font-size: 0.75rem;
+      color: #6b7280;
+      margin-bottom: 10px;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 2px 8px;
+      margin-right: 4px;
+      font-size: 0.7rem;
+      border-radius: 999px;
+      background: #ecfdf3;
+      color: #15803d;
+    }
+
+    article p {
+      margin: 0 0 8px;
+      font-size: 0.9rem;
+    }
+
+    article ul {
+      padding-left: 18px;
+      margin-top: 4px;
+      margin-bottom: 8px;
+      font-size: 0.9rem;
+    }
+
+    aside {
+      min-width: 0;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 14px 16px 16px;
+      margin-bottom: 14px;
+      box-shadow: 0 6px 18px rgba(15,23,42,0.05);
+      font-size: 0.9rem;
+    }
+
+    .card h3 {
+      margin-top: 0;
+      margin-bottom: 8px;
+      font-size: 1rem;
+      color: #14532d;
+    }
+
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 4px;
+    }
+
+    .pill {
+      padding: 3px 10px;
+      border-radius: 999px;
+      border: 1px solid #d1fae5;
+      background: #f0fdf4;
+      color: #166534;
+      font-size: 0.75rem;
+    }
+
+    .timeline {
+      list-style: none;
+      padding-left: 0;
+      margin: 0;
+    }
+
+    .timeline li {
+      position: relative;
+      padding-left: 14px;
+      margin-bottom: 6px;
+    }
+
+    .timeline li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 6px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #22c55e;
+    }
+
+    footer {
+      text-align: center;
+      padding: 16px 0 18px;
+      font-size: 0.8rem;
+      color: #6b7280;
+    }
+
+    footer a {
+      color: #15803d;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.6rem;
+      }
+
+      .container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>绿色生活笔记</h1>
+    <p>记录个人的可持续发展实践：从一杯水、一度电开始，和地球好好相处。</p>
+  </header>
+
+  <nav>
+    <a href="#low-carbon">低碳生活</a>
+    <a href="#energy">节能减排</a>
+    <a href="#waste">减塑与零废弃</a>
+    <a href="#food">可持续饮食</a>
+  </nav>
+
+  <div class="container">
+    <main>
+      <article id="low-carbon">
+        <h2>从今天开始的 5 个低碳小习惯</h2>
+        <div class="post-meta">
+          <span>2026-02-28 · 作者：jun chen</span>
+          <span class="tag">低碳生活</span>
+          <span class="tag">个人行动</span>
+        </div>
+        <p>可持续发展并不只是政府和企业的事情，在家里、在通勤路上，我们每个人每天的选择都会悄悄改变排放曲线。</p>
+        <p>你可以从这些简单又容易坚持的习惯开始：</p>
+        <ul>
+          <li>短距离优先步行或骑行，尽量少开车或打车。</li>
+          <li>设置空调合理温度，夏天空调不低于 26℃，冬天不过度制热。</li>
+          <li>给电器“断电”：不用时拔掉充电器，关闭待机灯。</li>
+          <li>随身带一只水杯，减少一次性瓶装水的使用。</li>
+          <li>尽量一次性规划好出行路线，减少来回奔波造成的额外排放。</li>
+        </ul>
+        <p>可持续生活更像是一场“马拉松”，不是追求完美，而是尽量让下一次选择比这一次更温柔一点。</p>
+      </article>
+
+      <article id="energy">
+        <h2>家庭节能：让每一度电都更有价值</h2>
+        <div class="post-meta">
+          <span>2026-02-21 · 作者：jun chen</span>
+          <span class="tag">节能减排</span>
+          <span class="tag">家庭实践</span>
+        </div>
+        <p>家庭用电在很多国家都是碳排放的重要来源之一，优化用电习惯不仅可以减少环境压力，还能实实在在地降低电费开支。</p>
+        <p>可以尝试这样做：</p>
+        <ul>
+          <li>优先选择高能效等级的家电，把旧设备“升级”为更省电的版本。</li>
+          <li>充分利用自然采光，白天少开灯，合理布置书桌和工作区。</li>
+          <li>集中使用高耗能电器，例如洗衣、烘干安排在同一时段完成。</li>
+          <li>给冰箱“减负”：避免长期开门、塞得过满或过空影响能效。</li>
+          <li>定期清理空调滤网，让机器在轻松状态下工作。</li>
+        </ul>
+        <p>当我们认真对待家里的每一度电、每一滴水，节能就不再是口号，而是融进生活的习惯。</p>
+      </article>
+
+      <article id="waste">
+        <h2>减塑生活：和一次性说“慢慢再见”</h2>
+        <div class="post-meta">
+          <span>2026-02-10 · 作者：jun chen</span>
+          <span class="tag">零废弃</span>
+          <span class="tag">绿色消费</span>
+        </div>
+        <p>塑料本身并不是“敌人”，真正造成压力的是大量一次性、难回收的塑料制品和被忽略的垃圾处理方式。</p>
+        <p>如果你想尝试更友好的生活方式，不必一下子做到零废弃，可以从这些步骤慢慢开始：</p>
+        <ul>
+          <li>随身携带购物袋，减少一次性塑料袋的领取。</li>
+          <li>外卖和打包时，备注自带餐具或“不需要一次性餐具”。</li>
+          <li>选择可重复使用的杯子、吸管、饭盒和保鲜盒。</li>
+          <li>在购买日用品时，优先考虑可补充装或简单包装的产品。</li>
+          <li>学习正确的垃圾分类方法，让可回收物真正回到循环系统中。</li>
+        </ul>
+        <p>每少用一件一次性产品，就少为未来留下一个无法分解的“记号”。</p>
+      </article>
+
+      <article id="food">
+        <h2>餐桌上的可持续：吃出对地球的温柔</h2>
+        <div class="post-meta">
+          <span>2026-01-30 · 作者：jun chen</span>
+          <span class="tag">可持续饮食</span>
+          <span class="tag">绿色生活</span>
+        </div>
+        <p>饮食结构和食材选择对环境的影响远比我们想象中大，适度调整饮食习惯，是很多研究中被证明“影响力很大”的行动方向之一。</p>
+        <p>可以尝试这样为地球“加一份心意”：</p>
+        <ul>
+          <li>适当减少红肉摄入，多安排“无肉日”或以植物蛋白为主的餐食。</li>
+          <li>优先选择当季、本地生产的蔬菜水果，减少长途运输带来的排放。</li>
+          <li>合理规划菜单，减少食物浪费，让买回家的食材都有“归宿”。</li>
+          <li>在能力范围内支持有机、绿色或公平贸易的产品。</li>
+          <li>珍惜每一顿饭，用心对待食物，也是在尊重背后的土地和劳作。</li>
+        </ul>
+        <p>当我们调整餐盘上的比例，也是在悄悄调整与地球的关系。</p>
+      </article>
+    </main>
+
+    <aside>
+      <section class="card">
+        <h3>关于本站</h3>
+        <p>这是一个记录普通人可持续生活尝试的小博客，从身边细节出发，慢慢累积温柔而坚定的改变。</p>
+      </section>
+
+      <section class="card">
+        <h3>主题标签</h3>
+        <div class="pill-list">
+          <span class="pill">低碳通勤</span>
+          <span class="pill">节能家居</span>
+          <span class="pill">零废弃</span>
+          <span class="pill">绿色消费</span>
+          <span class="pill">可持续饮食</span>
+          <span class="pill">环保教育</span>
+        </div>
+      </section>
+
+      <section class="card">
+        <h3>行动清单 · 本周</h3>
+        <ul class="timeline">
+          <li>尝试 2 天不点外卖，在家做简单料理。</li>
+          <li>整理衣柜，把不再穿的衣物分类捐赠或回收。</li>
+          <li>记录 3 次本可以不开灯、不开空调的时刻。</li>
+          <li>带着自己的杯子，去附近咖啡店打包饮品。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h3>给未来的自己</h3>
+        <p>也许你改变不了世界所有的轨迹，但你可以改变自己的那一条。愿你在追求更好的生活时，也记得给地球留一片喘息的空间。</p>
+      </section>
+    </aside>
+  </div>
+
+  <footer>
+    <p>© 2026 绿色生活笔记 · 个人可持续发展博客 · jun chen</p>
+    <p>你可以自由修改这份页面的文字和样式，把它变成属于自己的故事。</p>
+  </footer>
+</body>
+</html>
